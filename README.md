@@ -43,6 +43,12 @@ Purpose
 
 This project is part of my learning journey as a BSc Computer Science student.
 
+## Live Demo
+
+Click here to use my calculator:
+
+https://priyanka-1330-jaiswal.github.io/Calculator-App/
+
 Created By
 
 Priyanka Jaiswal
